@@ -9,7 +9,7 @@ const CONFIG = {
 
   // "View Location" buttons. Paste the real Google Maps share links here.
   // While a value is '' its button stays hidden (no guessed/invented link).
-  engagementMapUrl: '', // St. Thomas Syro-Malabar Cathedral, Irinjalakuda
+  engagementMapUrl: 'https://maps.app.goo.gl/T7CUocfNCGPCcA39A?g_st=iwb', // St. Thomas Syro-Malabar Cathedral, Irinjalakuda
   marriageMapUrl: 'https://maps.app.goo.gl/GrF2aawdKx12SMag8?g_st=iwb',   // St. Joseph Church, Punkunnam, Thrissur
   receptionMapUrl: 'https://maps.app.goo.gl/o8T1MyvvHxtEJ4YG7?g_st=iwb'   // Marymatha Silver Jubilee Parish Hall, Kottekkad, Kuttur, Thrissur
 };
